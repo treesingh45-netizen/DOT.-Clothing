@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-teal-900: #0B2F2F;
+  --color-teal-800: #0E3D3D;
+  --color-teal-700: #124F4F;
+  --color-teal-600: #166363;
+  --color-teal-500: #1A7A7A;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FAFAFA;
+  color: #111827;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+/* Custom utility class for the 3D Spline/Gradients look */
+.bg-teal-gradient {
+  background: linear-gradient(135deg, #0B2F2F 0%, #166363 100%);
+}
